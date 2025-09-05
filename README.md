@@ -1,6 +1,6 @@
 # Recursividad, Backtracking y Divide & Vencerás
 
-Este proyecto implementa un sistema en consola en **Java** con tres problemas clásicos de programación, aplicando conceptos de **recursividad directa e indirecta**, **memoización**, **backtracking** y **divide & vencerás**.
+Este proyecto implementa un sistema en consola en **Java** con tres problemas, aplicando conceptos de **recursividad directa e indirecta**, **memoización**, **backtracking** y **divide & vencerás**.
 
 ---
 
@@ -57,14 +57,14 @@ En la terminal, ubicarse en la carpeta raíz del proyecto y ejecutar:
 javac -d bin -encoding UTF-8 src\*.java
 
 
-macOS / Linux
+### macOS / Linux
 
 javac -d bin -encoding UTF-8 src/*.java
 
 Esto compilará todos los archivos .java y generará los .class en la carpeta bin/.
 
 
-¿Cómo ejecutar el programa?
+### ¿Cómo ejecutar el programa?
 
 Dado que la clase principal Main está en el paquete src, la ejecución es:
 
